@@ -7,7 +7,7 @@
 - 方法
 
 类：  
-![image](https://upload-images.jianshu.io/upload_images/5336514-d05e8edc42eb1469.png?imageMogr2/auto-orient/strip|imageView2/2/w/512/format/webp)  
+![image](https://upload-images.jianshu.io/upload_images/5336514-d05e8edc42eb1469.png?imageMogr2/auto-orient/strip|imageView2/2/w/512/format/webp)    
 -表示private  
 #表示protected  
 ~表示default,也就是包权限    
